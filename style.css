@@ -4,10 +4,10 @@
 
 body {
     margin: 0;
-    font-family: 'Lato', sans-serif; /* Font baru untuk isi */
+    font-family: 'Lato', sans-serif;
     line-height: 1.6;
     background-color: #f4f7f6; 
-    color: #3a3a3a; /* Warna teks yang lebih soft */
+    color: #3a3a3a;
 }
 
 .main-container {
@@ -23,10 +23,10 @@ body {
 }
 
 h1, h2 {
-    font-family: 'Poppins', sans-serif; /* Font baru untuk judul */
+    font-family: 'Poppins', sans-serif;
     text-align: center;
     margin-bottom: 1.5rem;
-    color: #2d6a4f; /* Warna baru untuk judul */
+    color: #2d6a4f;
 }
 
 form, article {
@@ -45,7 +45,7 @@ fieldset {
 
 legend {
     font-weight: bold;
-    color: #2d6a4f; /* Warna disamakan dengan judul */
+    color: #2d6a4f;
     padding: 0 0.5rem;
 }
 
@@ -55,7 +55,6 @@ form label {
     font-weight: bold;
 }
 
-/* Perbaikan: Menambahkan koma pada selektor */
 form input[type="text"],
 form input[type="number"],
 form input[list],
@@ -73,7 +72,7 @@ button {
     padding: 1rem;
     border: none;
     border-radius: 4px;
-    background-color: #4CAF50; /* Warna tombol baru */
+    background-color: #4CAF50;
     color: white;
     font-size: 1.1rem;
     font-weight: bold;
@@ -82,33 +81,29 @@ button {
 }
 
 button:hover {
-    background-color: #45a049; /* Warna hover baru */
+    background-color: #45a049;
 }
 
 form input:focus,
 form textarea:focus {
     outline: none;
-    border-color: #4CAF50; /* Warna focus baru */
+    border-color: #4CAF50;
     box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
 }
 
-/* --- TANTANGAN BONUS: GAYA UNTUK <details>, <summary>, DAN <meter> --- */
-
-/* Membuat tag <summary> terlihat seperti tombol */
 summary {
     cursor: pointer;
     padding: 1rem;
-    background-color: #40916c; /* Warna tombol baru */
+    background-color: #40916c;
     color: white;
     font-weight: bold;
     border-radius: 8px;
     transition: background-color 0.2s ease-in-out;
-    list-style: none; /* Menghilangkan panah default */
+    list-style: none;
     position: relative;
     padding-left: 2.5rem;
 }
 
-/* Menambahkan ikon panah kustom */
 summary::before {
     content: '▶';
     position: absolute;
@@ -120,8 +115,6 @@ details[open] > summary::before {
     transform: rotate(90deg);
 }
 
-
-/* Menghilangkan panah default di browser Webkit (Chrome, Safari) */
 summary::-webkit-details-marker {
     display: none;
 }
@@ -130,7 +123,6 @@ summary:hover {
     background-color: #2d6a4f;
 }
 
-/* Memberi gaya pada tag <details> saat terbuka */
 details {
     border: 1px solid #e0e0e0;
     border-radius: 8px;
@@ -145,17 +137,15 @@ details[open] {
 details[open] > summary {
     border-bottom-left-radius: 0;
     border-bottom-right-radius: 0;
-    margin: -0.5rem -1rem 1rem -1rem; /* Agar menempel rapi saat terbuka */
+    margin: -0.5rem -1rem 1rem -1rem;
 }
 
 
-/* Memberi gaya yang lebih menarik pada tag <meter> */
 meter {
     width: 100%;
     height: 25px;
 }
 
-/* Gaya untuk bar meter di Chrome, Safari, Edge */
 meter::-webkit-meter-bar {
     background: #e0e0e0;
     border: 1px solid #ccc;
